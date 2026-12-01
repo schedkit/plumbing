@@ -8,6 +8,9 @@
   "scx_bpfland": {
     "imageURI": "ghcr.io/schedkit/scx_bpfland"
   },
+  "scx_cake": {
+    "imageURI": "ghcr.io/schedkit/scx_cake"
+  },
   "scx_cosmos": {
     "imageURI": "ghcr.io/schedkit/scx_cosmos"
   },
